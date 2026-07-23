@@ -2,10 +2,37 @@ export function initContact() {
   const contactForm = document.querySelector('#contactForm');
   const joinForm = document.querySelector('#joinForm');
   const trainerForm = document.querySelector('#trainerForm');
+  const paymentForm = document.querySelector('#paymentForm');
+
   const modalCloses = document.querySelectorAll('.modal-close');
   const modals = document.querySelectorAll('.modal-overlay');
 
-  // Close modals when clicking close button or background overlay
+  const confirmationModal = document.querySelector('#confirmationModal');
+  const confirmTitleEl = document.querySelector('#confirmTitle');
+  const confirmMsgEl = document.querySelector('#confirmMsg');
+
+  // Payment Method Tab Switchers (UPI vs Card vs NetBanking)
+  const payMethodTabs = document.querySelectorAll('.pay-tab-btn');
+  const payUpiForm = document.querySelector('#payUpiForm');
+  const payCardForm = document.querySelector('#payCardForm');
+
+  payMethodTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      payMethodTabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+
+      const method = tab.getAttribute('data-method');
+      if (method === 'upi') {
+        if (payUpiForm) payUpiForm.style.display = 'block';
+        if (payCardForm) payCardForm.style.display = 'none';
+      } else {
+        if (payUpiForm) payUpiForm.style.display = 'none';
+        if (payCardForm) payCardForm.style.display = 'block';
+      }
+    });
+  });
+
+  // Modal Close Listeners
   modalCloses.forEach(btn => {
     btn.addEventListener('click', () => {
       modals.forEach(m => m.classList.remove('active'));
@@ -22,54 +49,50 @@ export function initContact() {
     });
   });
 
-  // Toast Notification Trigger
-  function showToast(message, type = 'success') {
-    const container = document.querySelector('#toastContainer') || createToastContainer();
-    const toast = document.createElement('div');
-    toast.className = `toast toast-${type}`;
-    toast.innerHTML = `
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M22 11.08V12a10 10 10 1 1-5.93-9.14"></path>
-        <polyline points="22 4 12 14.01 9 11.01"></polyline>
-      </svg>
-      <span>${message}</span>
-    `;
+  // Show Success Confirmation Modal with Green Checkmark Animation
+  function showConfirmationModal(title, message) {
+    modals.forEach(m => m.classList.remove('active'));
 
-    container.appendChild(toast);
+    if (confirmTitleEl) confirmTitleEl.textContent = title;
+    if (confirmMsgEl) confirmMsgEl.textContent = message;
 
-    setTimeout(() => {
-      toast.style.opacity = '0';
-      toast.style.transform = 'translateX(50px)';
-      setTimeout(() => toast.remove(), 300);
-    }, 4000);
+    confirmationModal?.classList.add('active');
+    document.body.style.overflow = 'hidden';
   }
 
-  function createToastContainer() {
-    const el = document.createElement('div');
-    el.id = 'toastContainer';
-    el.className = 'toast-container';
-    document.body.appendChild(el);
-    return el;
+  // Handle Payment Form Submission
+  if (paymentForm) {
+    paymentForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const submitBtn = paymentForm.querySelector('button[type="submit"]');
+      if (submitBtn) {
+        submitBtn.innerHTML = 'Processing Payment...';
+        submitBtn.disabled = true;
+      }
+
+      setTimeout(() => {
+        if (submitBtn) {
+          submitBtn.innerHTML = 'Pay Now & Complete Order';
+          submitBtn.disabled = false;
+        }
+        paymentForm.reset();
+        showConfirmationModal(
+          '🎉 Payment Successful!',
+          'Your APEX ATHLETICS membership pass has been activated. A digital QR access badge has been sent to your WhatsApp & Email!'
+        );
+      }, 1500);
+    });
   }
 
   // Handle Contact Form Submit
   if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const submitBtn = contactForm.querySelector('button[type="submit"]');
-      if (submitBtn) {
-        submitBtn.innerHTML = 'Sending...';
-        submitBtn.disabled = true;
-      }
-
-      setTimeout(() => {
-        showToast('Thank you! Your message has been sent successfully. We will reach out shortly!');
-        contactForm.reset();
-        if (submitBtn) {
-          submitBtn.innerHTML = 'Send Message';
-          submitBtn.disabled = false;
-        }
-      }, 1000);
+      showConfirmationModal(
+        '💬 Message Sent!',
+        'Thank you for contacting APEX ATHLETICS Changanassery. Our team will get in touch with you shortly on WhatsApp!'
+      );
+      contactForm.reset();
     });
   }
 
@@ -77,21 +100,23 @@ export function initContact() {
   if (joinForm) {
     joinForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      showToast('🎉 Congratulations! Your pass / membership has been reserved. Check your email for details.');
+      showConfirmationModal(
+        '⚡ Pass Reserved!',
+        'Your 3-Day Free Trial Pass has been generated! Show your phone at the front desk in Changanassery to enter.'
+      );
       joinForm.reset();
-      document.querySelector('#joinModal')?.classList.remove('active');
-      document.body.style.overflow = '';
     });
   }
 
-  // Handle Trainer Booking Form Submit
+  // Handle Trainer Booking Submit
   if (trainerForm) {
     trainerForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      showToast('🏋️ Your personal training session request is submitted! Coach will contact you within 2 hours.');
+      showConfirmationModal(
+        '🏋️ Trainer Session Booked!',
+        'Your 1-on-1 coaching session request is confirmed. Your coach will message you on WhatsApp (+91 81578 76843) to schedule!'
+      );
       trainerForm.reset();
-      document.querySelector('#trainerModal')?.classList.remove('active');
-      document.body.style.overflow = '';
     });
   }
 }
