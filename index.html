@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no">
+  <title>APEX ATHLETICS | Mobile Luxury Fitness & Gym App</title>
+  <meta name="description" content="Transform your body and life at APEX ATHLETICS. Mobile-first 24/7 luxury gym web app featuring state-of-the-art equipment, certified personal trainers, class schedules, and custom workout programs.">
+  
+  <!-- Mobile Native Web App Meta Tags -->
+  <meta name="theme-color" content="#090c0b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="APEX Gym">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Sticky Top Mobile & Desktop Header -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M20.57 14.86L22 13.43 20.57 12 17 15.57 8.43 7 12 3.43 10.57 2 9.14 3.43 7.71 2 6.29 3.43 4.86 2 3.43 3.43 2 4.86 3.43 6.29 2 7.71 3.43 9.14 2 10.57 3.43 12 7 8.43 15.57 17 12 20.57 13.43 22 14.86 20.57 16.29 22 17.71 20.57 19.14 22 20.57 20.57 22 19.14 20.57 17.71 22 16.29 20.57 14.86z"/>
+          </svg>
+        </div>
+        <span>APEX<span class="text-highlight">ATHLETICS</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#programs" class="nav-link">Programs</a></li>
+        <li><a href="#schedule" class="nav-link">Schedule</a></li>
+        <li><a href="#equipment" class="nav-link">Equipment</a></li>
+        <li><a href="#trainers" class="nav-link">Trainers</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#bmi" class="nav-link">BMI Calc</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="btn btn-primary btn-sm btn-select-plan" data-plan="Free Trial Pass">
+          <span>Join Now</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Mobile Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Fullscreen Animated Mobile Menu Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="drawer-header">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M20.57 14.86L22 13.43 20.57 12 17 15.57 8.43 7 12 3.43 10.57 2 9.14 3.43 7.71 2 6.29 3.43 4.86 2 3.43 3.43 2 4.86 3.43 6.29 2 7.71 3.43 9.14 2 10.57 3.43 12 7 8.43 15.57 17 12 20.57 13.43 22 14.86 20.57 16.29 22 17.71 20.57 19.14 22 20.57 20.57 22 19.14 20.57 17.71 22 16.29 20.57 14.86z"/>
+          </svg>
+        </div>
+        <span>APEX<span class="text-highlight">ATHLETICS</span></span>
+      </a>
+    </div>
+
+    <ul class="drawer-links">
+      <li><a href="#about" class="drawer-link">About Us <span>→</span></a></li>
+      <li><a href="#programs" class="drawer-link">Workout Programs <span>→</span></a></li>
+      <li><a href="#schedule" class="drawer-link">Class Schedule <span>→</span></a></li>
+      <li><a href="#equipment" class="drawer-link">Equipment Showcase <span>→</span></a></li>
+      <li><a href="#trainers" class="drawer-link">Elite Trainers <span>→</span></a></li>
+      <li><a href="#pricing" class="drawer-link">Membership Plans <span>→</span></a></li>
+      <li><a href="#gallery" class="drawer-link">Photo Gallery <span>→</span></a></li>
+      <li><a href="#bmi" class="drawer-link">BMI Calculator <span>→</span></a></li>
+      <li><a href="#contact" class="drawer-link">Contact & Location <span>→</span></a></li>
+    </ul>
+
+    <div class="drawer-footer">
+      <button class="btn btn-primary btn-full btn-select-plan" data-plan="Free 3-Day Pass">
+        ⚡ Book Free 3-Day Trial Pass
+      </button>
+      <div style="display: flex; gap: 1rem; justify-content: center;">
+        <a href="tel:+918157876843" class="btn btn-glass btn-sm" style="flex: 1;">📞 Call Us</a>
+        <a href="https://wa.me/918157876843" target="_blank" class="btn btn-glass btn-sm" style="flex: 1;">💬 WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <video class="hero-video-bg" autoplay loop muted playsinline poster="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80">
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-man-runs-on-a-treadmill-in-a-gym-42618-large.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-anim-frames">
+      <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80" class="hero-anim-frame active" alt="Barbell Deadlift">
+      <img src="https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?auto=format&fit=crop&w=800&q=80" class="hero-anim-frame" alt="Bench Press">
+      <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=800&q=80" class="hero-anim-frame" alt="Boxing Punch">
+      <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" class="hero-anim-frame" alt="Sprint Workout">
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <div class="reveal active">
+        <div class="hero-badge">
+          <span>⚡ #1 MOBILE LUXURY FITNESS APP</span>
+        </div>
+        <h1 class="hero-title">
+          Transform Your Body.<br>
+          <span class="text-highlight">Transform Your Life.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Experience world-class equipment, certified personal trainers, and high-performance workout programs right from your smartphone.
+        </p>
+
+        <div class="hero-cta">
+          <button class="btn btn-primary btn-lg btn-select-plan" data-plan="VIP Pass">
+            <span>Join APEX Now</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+
+          <button class="btn btn-glass btn-lg btn-select-plan" data-plan="Free 3-Day Pass">
+            <span>Book Free Trial</span>
+          </button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number" data-target="5000" data-suffix="+">0</div>
+            <div class="stat-label">Active Members</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="50" data-suffix="+">0</div>
+            <div class="stat-label">Certified Trainers</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="120" data-suffix="+">0</div>
+            <div class="stat-label">Modern Machines</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="99.4" data-suffix="%" data-float="true">0</div>
+            <div class="stat-label">Goal Success</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator">
+      <span>Scroll Down</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M19 12l-7 7-7-7"/>
+      </svg>
+    </a>
+  </section>
+
+  <!-- About Section -->
+  <section class="section-padding" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrapper reveal">
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=800&q=80" alt="APEX Gym Interior Facility" loading="lazy">
+        </div>
+
+        <div class="reveal">
+          <div class="section-badge">ABOUT APEX ATHLETICS</div>
+          <h2 class="section-title">Where Aesthetics Meets <span class="text-highlight">Unmatched Performance</span></h2>
+          <p class="section-subtitle" style="margin-bottom: 1.5rem;">
+            APEX ATHLETICS was founded to redefine gym culture. We blend dark luxury aesthetic, contactless digital entry, and cutting-edge body analytics.
+          </p>
+
+          <div class="about-features">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h4 style="font-size: 1rem; margin-bottom: 0.2rem;">24/7 VIP Mobile Access</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Work out whenever inspiration strikes with contactless smartphone QR access.</p>
+              </div>
+            </div>
+
+            <div class="feature-box">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                </svg>
+              </div>
+              <div>
+                <h4 style="font-size: 1rem; margin-bottom: 0.2rem;">Smart Mobile Analytics</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Track heart rate, muscle output, and body comp metrics in real-time.</p>
+              </div>
+            </div>
+
+            <div class="feature-box">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <div>
+                <h4 style="font-size: 1rem; margin-bottom: 0.2rem;">Recovery Lounge</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Infrared sauna, cold plunge, and normatec compression therapy.</p>
+              </div>
+            </div>
+
+            <div class="feature-box">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <div>
+                <h4 style="font-size: 1rem; margin-bottom: 0.2rem;">Master Coaches</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Work 1-on-1 with IFBB pros and CSCS certified strength scientists.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workout Programs Section -->
+  <section class="section-padding" id="programs" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">HIGH PERFORMANCE PROGRAMS</div>
+        <h2 class="section-title">Built For Your <span class="text-highlight">Specific Goals</span></h2>
+        <p class="section-subtitle">Choose from intense group sessions or specialized training tracks engineered to burn fat and sculpt muscle.</p>
+      </div>
+
+      <div class="equipment-grid reveal">
+        <div class="glass-card">
+          <div style="height: 48px; width: 48px; background: rgba(16, 185, 129, 0.15); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary-light)" stroke-width="2">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+            </svg>
+          </div>
+          <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">HIIT & Metabolic Burn</h3>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1.25rem;">High-intensity interval training blending kettlebells, rowers, and bodyweight movements for maximum calorie afterburn.</p>
+          <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-main); border-top: 1px solid var(--border-light); padding-top: 1rem;">
+            <span>⏱ 45 Mins</span>
+            <span>🔥 ~750 kcal</span>
+            <span>⚡ Advanced</span>
+          </div>
+        </div>
+
+        <div class="glass-card">
+          <div style="height: 48px; width: 48px; background: rgba(16, 185, 129, 0.15); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary-light)" stroke-width="2">
+              <path d="M6 5v14M18 5v14M6 12h12M3 8h3M3 16h3M18 8h3M18 16h3"></path>
+            </svg>
+          </div>
+          <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Hypertrophy & Strength</h3>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1.25rem;">Scientific periodized resistance training aimed at building lean muscular mass and breaking personal lifting records.</p>
+          <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-main); border-top: 1px solid var(--border-light); padding-top: 1rem;">
+            <span>⏱ 60 Mins</span>
+            <span>🔥 ~550 kcal</span>
+            <span>⚡ All Levels</span>
+          </div>
+        </div>
+
+        <div class="glass-card">
+          <div style="height: 48px; width: 48px; background: rgba(16, 185, 129, 0.15); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary-light)" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 8v8M8 12h8"></path>
+            </svg>
+          </div>
+          <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Combat Conditioning</h3>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1.25rem;">Boxing heavy bag drills, pad work, and agility footwork combined with core stabilization for total body power.</p>
+          <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-main); border-top: 1px solid var(--border-light); padding-top: 1rem;">
+            <span>⏱ 50 Mins</span>
+            <span>🔥 ~800 kcal</span>
+            <span>⚡ Intermediate</span>
+          </div>
+        </div>
+
+        <div class="glass-card">
+          <div style="height: 48px; width: 48px; background: rgba(16, 185, 129, 0.15); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary-light)" stroke-width="2">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+            </svg>
+          </div>
+          <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Mobility & Yoga Flow</h3>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1.25rem;">Dynamic joint decompression, posture correction, and breathwork to enhance recovery and prevent injury.</p>
+          <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-main); border-top: 1px solid var(--border-light); padding-top: 1rem;">
+            <span>⏱ 45 Mins</span>
+            <span>🔥 ~300 kcal</span>
+            <span>⚡ All Levels</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Class Schedule -->
+  <section class="section-padding" id="schedule">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">TIMETABLE</div>
+        <h2 class="section-title">Weekly Class <span class="text-highlight">Schedule</span></h2>
+        <p class="section-subtitle">Reserve your spot in our guided group sessions coached by industry experts.</p>
+      </div>
+
+      <div class="filter-tabs reveal">
+        <button class="tab-btn schedule-day-btn active" data-day="all">All Days</button>
+        <button class="tab-btn schedule-day-btn" data-day="mon">Monday</button>
+        <button class="tab-btn schedule-day-btn" data-day="tue">Tuesday</button>
+        <button class="tab-btn schedule-day-btn" data-day="wed">Wednesday</button>
+        <button class="tab-btn schedule-day-btn" data-day="thu">Thursday</button>
+        <button class="tab-btn schedule-day-btn" data-day="fri">Friday</button>
+        <button class="tab-btn schedule-day-btn" data-day="sat">Saturday</button>
+      </div>
+
+      <div class="schedule-table-wrapper reveal">
+        <div class="schedule-row" data-day="mon">
+          <div><strong style="color: var(--primary-light);">06:30 AM - 07:30 AM</strong></div>
+          <div><strong style="font-size: 1.1rem; color: #fff;">Sunrise HIIT & Burn</strong> <span style="font-size: 0.8rem; color: var(--text-muted); display: block;">Studio A • Cardio Zone</span></div>
+          <div>Coach Elena Rostova</div>
+          <div style="text-align: right;"><button class="btn btn-primary btn-sm btn-select-plan" data-plan="Class Spot: Sunrise HIIT">Book Spot</button></div>
+        </div>
+
+        <div class="schedule-row" data-day="tue">
+          <div><strong style="color: var(--primary-light);">09:00 AM - 10:15 AM</strong></div>
+          <div><strong style="font-size: 1.1rem; color: #fff;">Olympic Powerlifting Lab</strong> <span style="font-size: 0.8rem; color: var(--text-muted); display: block;">Platform B • Heavy Cage</span></div>
+          <div>Coach Marcus Vance</div>
+          <div style="text-align: right;"><button class="btn btn-primary btn-sm btn-select-plan" data-plan="Class Spot: Powerlifting">Book Spot</button></div>
+        </div>
+
+        <div class="schedule-row" data-day="wed">
+          <div><strong style="color: var(--primary-light);">05:30 PM - 06:30 PM</strong></div>
+          <div><strong style="font-size: 1.1rem; color: #fff;">Combat Boxing Blitz</strong> <span style="font-size: 0.8rem; color: var(--text-muted); display: block;">Ring 1 • Boxing Arena</span></div>
+          <div>Coach David Sterling</div>
+          <div style="text-align: right;"><button class="btn btn-primary btn-sm btn-select-plan" data-plan="Class Spot: Boxing Blitz">Book Spot</button></div>
+        </div>
+
+        <div class="schedule-row" data-day="thu">
+          <div><strong style="color: var(--primary-light);">07:00 PM - 08:00 PM</strong></div>
+          <div><strong style="font-size: 1.1rem; color: #fff;">Deep Tissue Recovery & Mobility</strong> <span style="font-size: 0.8rem; color: var(--text-muted); display: block;">Zen Studio • Spa Deck</span></div>
+          <div>Coach Elena Rostova</div>
+          <div style="text-align: right;"><button class="btn btn-primary btn-sm btn-select-plan" data-plan="Class Spot: Mobility">Book Spot</button></div>
+        </div>
+
+        <div class="schedule-row" data-day="fri">
+          <div><strong style="color: var(--primary-light);">06:00 PM - 07:15 PM</strong></div>
+          <div><strong style="font-size: 1.1rem; color: #fff;">Hypertrophy Chest & Arms</strong> <span style="font-size: 0.8rem; color: var(--text-muted); display: block;">Free Weight Platform</span></div>
+          <div>Coach Marcus Vance</div>
+          <div style="text-align: right;"><button class="btn btn-primary btn-sm btn-select-plan" data-plan="Class Spot: Hypertrophy">Book Spot</button></div>
+        </div>
+
+        <div class="schedule-row" data-day="sat">
+          <div><strong style="color: var(--primary-light);">10:00 AM - 11:30 AM</strong></div>
+          <div><strong style="font-size: 1.1rem; color: #fff;">Weekend Endurance Shred</strong> <span style="font-size: 0.8rem; color: var(--text-muted); display: block;">Main Turf Field</span></div>
+          <div>Coach David Sterling</div>
+          <div style="text-align: right;"><button class="btn btn-primary btn-sm btn-select-plan" data-plan="Class Spot: Weekend Shred">Book Spot</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gym Equipment Showcase Section -->
+  <section class="section-padding" id="equipment" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">PREMIUM MACHINERY</div>
+        <h2 class="section-title">World-Class <span class="text-highlight">Equipment Showcase</span></h2>
+        <p class="section-subtitle">Click any card to inspect full biomechanical specifications, targeted muscle groups, and brand details.</p>
+      </div>
+
+      <div class="equipment-grid reveal">
+        <div class="equipment-card" data-muscles="Cardiovascular System, Quadriceps, Calves, Glutes" data-brand="Technogym Skillrun Live 5000">
+          <div class="equipment-img">
+            <img src="https://images.unsplash.com/photo-1576678927484-cc9099a50801?auto=format&fit=crop&w=800&q=80" alt="Commercial Treadmills" loading="lazy">
+            <span class="equipment-tag">Cardio Zone</span>
+          </div>
+          <div class="equipment-body">
+            <h3 class="equipment-name">Curved & Touchscreen Treadmills</h3>
+            <p class="equipment-desc">Technogym Skillrun series with interactive HD virtual trails and sprint resistance modes.</p>
+          </div>
+        </div>
+
+        <div class="equipment-card" data-muscles="Pectoralis Major, Triceps Brachii, Anterior Deltoid" data-brand="Eleiko International Competition Bench">
+          <div class="equipment-img">
+            <img src="https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?auto=format&fit=crop&w=800&q=80" alt="Olympic Bench Press" loading="lazy">
+            <span class="equipment-tag">Free Weights</span>
+          </div>
+          <div class="equipment-body">
+            <h3 class="equipment-name">Olympic Bench Press Station</h3>
+            <p class="equipment-desc">Competition-grade Eleiko bench press with spotter platforms and band pegs.</p>
+          </div>
+        </div>
+
+        <div class="equipment-card" data-muscles="Biceps, Triceps, Deltoids, Latissimus Dorsi" data-brand="CPU Urethane Custom Rack">
+          <div class="equipment-img">
+            <img src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?auto=format&fit=crop&w=800&q=80" alt="Pro Urethane Dumbbells" loading="lazy">
+            <span class="equipment-tag">Free Weights</span>
+          </div>
+          <div class="equipment-body">
+            <h3 class="equipment-name">Urethane Pro Dumbbell Rack</h3>
+            <p class="equipment-desc">Precision-balanced rubberized dumbbells ranging from 2kg up to 60kg in 2.5kg increments.</p>
+          </div>
+        </div>
+
+        <div class="equipment-card" data-muscles="Hamstrings, Gluteus Maximus, Erector Spinae, Trapezius" data-brand="Rogue Ohio Calibrated Steel 20kg">
+          <div class="equipment-img">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80" alt="Calibrated Barbells" loading="lazy">
+            <span class="equipment-tag">Powerlifting</span>
+          </div>
+          <div class="equipment-body">
+            <h3 class="equipment-name">Calibrated Olympic Barbells</h3>
+            <p class="equipment-desc">20kg Swedish steel bars rated up to 1,500 lbs with color-coded bumper plates.</p>
+          </div>
+        </div>
+
+        <div class="equipment-card" data-muscles="Quadriceps, Gluteus, Core Stabilizers" data-brand="Rogue Monster RM-6 Power Cage">
+          <div class="equipment-img">
+            <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=800&q=80" alt="Heavy Duty Squat Rack" loading="lazy">
+            <span class="equipment-tag">Strength Platform</span>
+          </div>
+          <div class="equipment-body">
+            <h3 class="equipment-name">Heavy Duty Power Cages</h3>
+            <p class="equipment-desc">Rogue Monster Racks with safety straps, pull-up multi-grips, and integrated platforms.</p>
+          </div>
+        </div>
+
+        <div class="equipment-card" data-muscles="Pectorals, Rotator Cuff, Abdominals, Arms" data-brand="Life Fitness Signature Series">
+          <div class="equipment-img">
+            <img src="https://images.unsplash.com/photo-1598136490941-30d885318aba?auto=format&fit=crop&w=800&q=80" alt="Multi-Station Cable Machine" loading="lazy">
+            <span class="equipment-tag">Isolations</span>
+          </div>
+          <div class="equipment-body">
+            <h3 class="equipment-name">Multi-Station Cable Crossover</h3>
+            <p class="equipment-desc">Dual adjustable pulley systems with 30+ attachment handles for smooth constant tension.</p>
+          </div>
+        </div>
+
+        <div class="equipment-card" data-muscles="Latissimus Dorsi, Rhomboids, Quadriceps, Core" data-brand="Concept2 Model D PM5 Ergometer">
+          <div class="equipment-img">
+            <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=80" alt="Concept2 Rowing Machine" loading="lazy">
+            <span class="equipment-tag">Endurance</span>
+          </div>
+          <div class="equipment-body">
+            <h3 class="equipment-name">Concept2 Air Ergometers</h3>
+            <p class="equipment-desc">Gold standard air resistance rowers with PM5 monitors for precise metric tracking.</p>
+          </div>
+        </div>
+
+        <div class="equipment-card" data-muscles="Quadriceps, Calves, Glutes, Heart Rate" data-brand="Stages SC3 Indoor Magnetic Cycle">
+          <div class="equipment-img">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="Spin Cycling Station" loading="lazy">
+            <span class="equipment-tag">Spin Studio</span>
+          </div>
+          <div class="equipment-body">
+            <h3 class="equipment-name">Magnetic Spin Bicycles</h3>
+            <p class="equipment-desc">Stages SC3 indoor magnetic resistance bikes with SPD clip pedals and power meters.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trainer Profiles Section -->
+  <section class="section-padding" id="trainers">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">ELITE COACHES</div>
+        <h2 class="section-title">Meet Your <span class="text-highlight">Master Trainers</span></h2>
+        <p class="section-subtitle">Certified experts committed to taking your physical and mental strength to the next level.</p>
+      </div>
+
+      <div class="trainers-grid reveal">
+        <div class="trainer-card">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=800&q=80" alt="Coach Marcus Vance" loading="lazy">
+            <div class="trainer-info-overlay">
+              <h3 class="trainer-name">Marcus Vance</h3>
+              <div class="trainer-spec">Head of Strength & Conditioning</div>
+              <div class="trainer-certs">
+                <span class="cert-tag">CSCS Certified</span>
+                <span class="cert-tag">10+ Yrs Experience</span>
+                <span class="cert-tag">Powerlifting</span>
+              </div>
+              <button class="btn btn-primary btn-sm btn-full btn-book-trainer" data-trainer="Marcus Vance">Book 1-on-1 Session</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-card">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=800&q=80" alt="Coach Elena Rostova" loading="lazy">
+            <div class="trainer-info-overlay">
+              <h3 class="trainer-name">Elena Rostova</h3>
+              <div class="trainer-spec">Fat Loss & Body Recomposition</div>
+              <div class="trainer-certs">
+                <span class="cert-tag">NASM Master CPT</span>
+                <span class="cert-tag">Precision Nutrition</span>
+                <span class="cert-tag">HIIT</span>
+              </div>
+              <button class="btn btn-primary btn-sm btn-full btn-book-trainer" data-trainer="Elena Rostova">Book 1-on-1 Session</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-card">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" alt="Coach David Sterling" loading="lazy">
+            <div class="trainer-info-overlay">
+              <h3 class="trainer-name">David Sterling</h3>
+              <div class="trainer-spec">Hypertrophy & Physique Sculpting</div>
+              <div class="trainer-certs">
+                <span class="cert-tag">IFBB Pro Athlete</span>
+                <span class="cert-tag">ACE Specialist</span>
+                <span class="cert-tag">Hypertrophy</span>
+              </div>
+              <button class="btn btn-primary btn-sm btn-full btn-book-trainer" data-trainer="David Sterling">Book 1-on-1 Session</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Membership Plans Section -->
+  <section class="section-padding" id="pricing" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">MEMBERSHIP TIERS</div>
+        <h2 class="section-title">Invest In Your <span class="text-highlight">Physical Greatness</span></h2>
+        <p class="section-subtitle">No long-term contracts. Transparent pricing with full access to our luxury facilities.</p>
+      </div>
+
+      <div class="billing-switch-wrapper reveal">
+        <span class="switch-label active" id="monthlyLabel">Monthly Billing</span>
+        <div class="toggle-switch" id="billingToggle">
+          <div class="toggle-slider"></div>
+        </div>
+        <span class="switch-label" id="annualLabel">Annual Billing <span class="badge-discount">SAVE 20%</span></span>
+      </div>
+
+      <div class="pricing-grid reveal">
+        <div class="glass-card pricing-card">
+          <div>
+            <h3 style="font-size: 1.25rem;">Basic Access</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Ideal for self-guided lifters</p>
+            <div class="price-box">
+              <span class="price-currency">$</span>
+              <span class="price-val" data-monthly="39" data-annual="30">39</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Standard Gym Floor Access</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Locker Rooms & Showers</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Free WiFi & Mobile App</span>
+              </li>
+            </ul>
+          </div>
+          <button class="btn btn-glass btn-full btn-select-plan" data-plan="Basic Plan">Choose Basic</button>
+        </div>
+
+        <div class="glass-card pricing-card">
+          <div>
+            <h3 style="font-size: 1.25rem;">Standard Club</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Includes group classes & recovery</p>
+            <div class="price-box">
+              <span class="price-currency">$</span>
+              <span class="price-val" data-monthly="69" data-annual="55">69</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Full 24/7 Facility Access</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Unlimited Group Fitness Classes</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Sauna & Steam Room Pass</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Monthly InBody Scan</span>
+              </li>
+            </ul>
+          </div>
+          <button class="btn btn-glass btn-full btn-select-plan" data-plan="Standard Plan">Choose Standard</button>
+        </div>
+
+        <div class="glass-card pricing-card popular">
+          <div class="popular-badge">MOST POPULAR</div>
+          <div>
+            <h3 style="font-size: 1.25rem;">Premium All-Access</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Complete fitness & nutrition stack</p>
+            <div class="price-box">
+              <span class="price-currency">$</span>
+              <span class="price-val" data-monthly="99" data-annual="79">99</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>All Standard Features Included</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Custom Nutrition & Meal Plan</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>2 Personal Training Sessions/mo</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Free Guest Pass Every Month</span>
+              </li>
+            </ul>
+          </div>
+          <button class="btn btn-primary btn-full btn-select-plan" data-plan="Premium Plan">Get Premium Pass</button>
+        </div>
+
+        <div class="glass-card pricing-card">
+          <div>
+            <h3 style="font-size: 1.25rem;">VIP Coaching</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Dedicated 1-on-1 master trainer</p>
+            <div class="price-box">
+              <span class="price-currency">$</span>
+              <span class="price-val" data-monthly="199" data-annual="159">199</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Unlimited 1-on-1 Coach Sessions</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Priority Locker & Towel Service</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Cryotherapy & Ice Bath Lounge</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>24/7 WhatsApp Coach Direct Line</span>
+              </li>
+            </ul>
+          </div>
+          <button class="btn btn-glass btn-full btn-select-plan" data-plan="VIP Coaching">Choose VIP Pass</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section class="section-padding" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">ATMOSPHERE & VIBES</div>
+        <h2 class="section-title">Explore Our <span class="text-highlight">Workout Gallery</span></h2>
+        <p class="section-subtitle">Take a visual tour inside our luxury training grounds, high-energy classes, heavy platforms, and member transformations.</p>
+      </div>
+
+      <div class="filter-tabs reveal">
+        <button class="tab-btn gallery-tab-btn active" data-filter="all">All Photos</button>
+        <button class="tab-btn gallery-tab-btn" data-filter="interior">Facility Interior</button>
+        <button class="tab-btn gallery-tab-btn" data-filter="workouts">Live Workouts</button>
+        <button class="tab-btn gallery-tab-btn" data-filter="transformations">Transformations</button>
+        <button class="tab-btn gallery-tab-btn" data-filter="recovery">Recovery & Spa</button>
+      </div>
+
+      <div class="gallery-grid reveal">
+        <div class="gallery-item" data-category="interior" data-caption="State-of-the-Art Free Weight Arena with Matte Finishes">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80" alt="Free Weights Arena" loading="lazy">
+          <div class="gallery-overlay"><div class="zoom-icon">🔍</div></div>
+        </div>
+
+        <div class="gallery-item" data-category="workouts" data-caption="High Intensity Barbell Deadlift Session">
+          <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1200&q=80" alt="Barbell Lifting Session" loading="lazy">
+          <div class="gallery-overlay"><div class="zoom-icon">🔍</div></div>
+        </div>
+
+        <div class="gallery-item" data-category="interior" data-caption="Olympic Squat Cage & Bumper Plate Rack">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=1200&q=80" alt="Squat Rack Station" loading="lazy">
+          <div class="gallery-overlay"><div class="zoom-icon">🔍</div></div>
+        </div>
+
+        <div class="gallery-item" data-category="workouts" data-caption="1-on-1 Boxing Conditioning & Heavy Bag Drills">
+          <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=1200&q=80" alt="Boxing Workout" loading="lazy">
+          <div class="gallery-overlay"><div class="zoom-icon">🔍</div></div>
+        </div>
+
+        <div class="gallery-item" data-category="transformations" data-caption="12-Week Body Recomposition & Physique Transformation">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1200&q=80" alt="Member Transformation Result" loading="lazy">
+          <div class="gallery-overlay"><div class="zoom-icon">🔍</div></div>
+        </div>
+
+        <div class="gallery-item" data-category="recovery" data-caption="Infrared Sauna & Hydrotherapy Recovery Suite">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80" alt="Infrared Sauna Lounge" loading="lazy">
+          <div class="gallery-overlay"><div class="zoom-icon">🔍</div></div>
+        </div>
+
+        <div class="gallery-item" data-category="workouts" data-caption="Cardio Sprint Training on Technogym Treadmills">
+          <img src="https://images.unsplash.com/photo-1576678927484-cc9099a50801?auto=format&fit=crop&w=1200&q=80" alt="Treadmill Running" loading="lazy">
+          <div class="gallery-overlay"><div class="zoom-icon">🔍</div></div>
+        </div>
+
+        <div class="gallery-item" data-category="interior" data-caption="Precision Dumbbells Rack up to 60kg">
+          <img src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?auto=format&fit=crop&w=1200&q=80" alt="Dumbbell Rack Area" loading="lazy">
+          <div class="gallery-overlay"><div class="zoom-icon">🔍</div></div>
+        </div>
+
+        <div class="gallery-item" data-category="workouts" data-caption="Group HIIT Kettlebell & Turf Functional Class">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1200&q=80" alt="HIIT Group Class" loading="lazy">
+          <div class="gallery-overlay"><div class="zoom-icon">🔍</div></div>
+        </div>
+
+        <div class="gallery-item" data-category="interior" data-caption="Luxurious Locker Rooms with Biometric Lockers">
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1200&q=80" alt="Locker Room Facility" loading="lazy">
+          <div class="gallery-overlay"><div class="zoom-icon">🔍</div></div>
+        </div>
+
+        <div class="gallery-item" data-category="workouts" data-caption="High-Speed Ergometer Rowing Sprints">
+          <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=1200&q=80" alt="Concept2 Rower Sprint" loading="lazy">
+          <div class="gallery-overlay"><div class="zoom-icon">🔍</div></div>
+        </div>
+
+        <div class="gallery-item" data-category="recovery" data-caption="Cold Plunge & Cryotherapy Decompression Basin">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=80" alt="Cold Plunge Lounge" loading="lazy">
+          <div class="gallery-overlay"><div class="zoom-icon">🔍</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive BMI Calculator Section -->
+  <section class="section-padding" id="bmi" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">BODY ANALYTICS</div>
+        <h2 class="section-title">Calculate Your <span class="text-highlight">BMI & Fitness Status</span></h2>
+        <p class="section-subtitle">Use our interactive tool to evaluate your body mass index and get a tailored workout program recommendation.</p>
+      </div>
+
+      <div class="bmi-wrapper reveal">
+        <div class="glass-card">
+          <div class="filter-tabs" style="justify-content: flex-start; margin-bottom: 1.5rem;">
+            <button class="tab-btn active" id="bmiMetricBtn">Metric (cm/kg)</button>
+            <button class="tab-btn" id="bmiImperialBtn">Imperial (ft/lbs)</button>
+          </div>
+
+          <div id="bmiMetricInputs">
+            <div class="form-group">
+              <label class="form-label" for="bmiHeightCm">Height (cm)</label>
+              <input type="number" id="bmiHeightCm" class="form-control" value="175" min="100" max="250">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bmiWeightKg">Weight (kg)</label>
+              <input type="number" id="bmiWeightKg" class="form-control" value="72" min="30" max="250">
+            </div>
+          </div>
+
+          <div id="bmiImperialInputs" style="display: none;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div class="form-group">
+                <label class="form-label" for="bmiHeightFt">Height (Feet)</label>
+                <input type="number" id="bmiHeightFt" class="form-control" value="5" min="3" max="8">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="bmiHeightIn">Height (Inches)</label>
+                <input type="number" id="bmiHeightIn" class="form-control" value="9" min="0" max="11">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bmiWeightLbs">Weight (lbs)</label>
+              <input type="number" id="bmiWeightLbs" class="form-control" value="160" min="60" max="500">
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-full" id="calcBmiBtn" style="margin-top: 1rem;">Calculate Now</button>
+        </div>
+
+        <div class="bmi-meter-box">
+          <div style="font-size: 0.85rem; color: var(--text-muted); uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Your Body Mass Index</div>
+          <div class="bmi-score" id="bmiScore">23.5</div>
+          <div class="bmi-status" id="bmiStatus" style="color: var(--primary-light);">Healthy Weight</div>
+
+          <div class="bmi-range-bar"></div>
+
+          <p id="bmiRecText" style="font-size: 0.9rem; color: var(--text-main); margin-bottom: 1.5rem;">
+            Recommended: Functional Strength & Peak Athletic Performance Plan
+          </p>
+
+          <button class="btn btn-glass btn-sm btn-select-plan" data-plan="Custom Program">
+            Get Custom Training Plan
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion Section -->
+  <section class="section-padding" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">CLEAR ANSWERS</div>
+        <h2 class="section-title">Frequently Asked <span class="text-highlight">Questions</span></h2>
+        <p class="section-subtitle">Everything you need to know about joining APEX ATHLETICS.</p>
+      </div>
+
+      <div class="faq-grid reveal">
+        <div class="faq-item active">
+          <div class="faq-header">
+            <span>What are your operating hours?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="faq-content">
+            APEX ATHLETICS offers 24/7 digital access for all members. Our front desk staff and certified coaches are on floor Mon-Fri 5:00 AM - 11:00 PM and Sat-Sun 6:00 AM - 10:00 PM.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <span>How does the 3-Day Free Trial work?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="faq-content">
+            Simply fill out our online trial form or visit the reception. You'll receive a digital QR pass on your smartphone granting complete 3-day access to all floor equipment, group classes, and sauna recovery amenities.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <span>Are there long-term contract lock-ins?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="faq-content">
+            No! We believe in earning your loyalty. All our monthly plans are month-to-month and can be paused or cancelled anytime with 7 days notice through our mobile app.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <span>Do you provide personal nutrition plans?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="faq-content">
+            Yes! Premium and VIP members receive custom macronutrient targets, meal prep guides, and bi-weekly body composition adjustments from our certified sports dietitians.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Google Maps Section -->
+  <section class="section-padding" id="contact" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">LOCATION & CONTACT</div>
+        <h2 class="section-title">Start Your Journey <span class="text-highlight">Today</span></h2>
+        <p class="section-subtitle">Visit our flagship luxury center or send us a message to speak with a fitness consultant.</p>
+      </div>
+
+      <div class="contact-grid reveal">
+        <div class="glass-card">
+          <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem;">Get In Touch</h3>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="contact-icon-box">📍</div>
+              <div>
+                <strong style="color: #ffffff;">Location</strong>
+                <p style="font-size: 0.85rem;">742 Evergreen Terrace, Luxury District, NY 10001</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon-box">📞</div>
+              <div>
+                <strong style="color: #ffffff;">Phone Line</strong>
+                <p style="font-size: 0.85rem;"><a href="tel:+918157876843" style="color: var(--primary-light);">+91 81578 76843</a></p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon-box">💬</div>
+              <div>
+                <strong style="color: #ffffff;">Instant WhatsApp</strong>
+                <p style="font-size: 0.85rem;"><a href="https://wa.me/918157876843" target="_blank" style="color: var(--primary-light);">Chat on WhatsApp (+91 81578 76843) →</a></p>
+              </div>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 1rem;">
+            <a href="tel:+918157876843" class="btn btn-primary btn-full">Direct Call</a>
+            <a href="https://wa.me/918157876843" target="_blank" class="btn btn-glass btn-full">WhatsApp Us</a>
+          </div>
+        </div>
+
+        <div class="glass-card">
+          <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem;">Send Inquiry / Book Pass</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label class="form-label" for="contactName">Full Name</label>
+              <input type="text" id="contactName" class="form-control" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" class="form-control" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contactPhone">Phone Number</label>
+              <input type="tel" id="contactPhone" class="form-control" placeholder="+91 81578 76843" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contactMsg">Message / Preferred Goal</label>
+              <textarea id="contactMsg" class="form-control" rows="3" placeholder="Tell us about your fitness goal..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <div style="margin-top: 3.5rem; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-glass); height: 350px;">
+        <iframe title="Gym Location Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.2543635164!2d-74.11976373946229!3d40.697670100000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0; filter: invert(90%) hue-rotate(180deg);" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#" class="logo" style="margin-bottom: 1rem; display: inline-flex;">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M20.57 14.86L22 13.43 20.57 12 17 15.57 8.43 7 12 3.43 10.57 2 9.14 3.43 7.71 2 6.29 3.43 4.86 2 3.43 3.43 2 4.86 3.43 6.29 2 7.71 3.43 9.14 2 10.57 3.43 12 7 8.43 15.57 17 12 20.57 13.43 22 14.86 20.57 16.29 22 17.71 20.57 19.14 22 20.57 20.57 22 19.14 20.57 17.71 22 16.29 20.57 14.86z"/>
+              </svg>
+            </div>
+            <span>APEX<span class="text-highlight">ATHLETICS</span></span>
+          </a>
+          <p style="font-size: 0.875rem; color: var(--text-muted); max-width: 320px;">
+            The premier luxury 24/7 gym & athletic center dedicated to physical transformation, high performance, and longevity.
+          </p>
+        </div>
+
+        <div>
+          <h4 style="font-size: 1rem; margin-bottom: 1rem; color: #ffffff;">Quick Links</h4>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.875rem; color: var(--text-muted);">
+            <li><a href="#about">About APEX</a></li>
+            <li><a href="#programs">Workout Programs</a></li>
+            <li><a href="#schedule">Class Schedule</a></li>
+            <li><a href="#equipment">Equipment Showcase</a></li>
+            <li><a href="#trainers">Elite Coaches</a></li>
+            <li><a href="#pricing">Membership Pricing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="font-size: 1rem; margin-bottom: 1rem; color: #ffffff;">Operating Hours</h4>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.85rem; color: var(--text-muted);">
+            <li><strong>Digital Access:</strong> 24/7 / 365 Days</li>
+            <li><strong>Mon - Fri:</strong> 5:00 AM - 11:00 PM</li>
+            <li><strong>Sat - Sun:</strong> 6:00 AM - 10:00 PM</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="font-size: 1rem; margin-bottom: 1rem; color: #ffffff;">Connect With Us</h4>
+          <div style="display: flex; gap: 0.75rem;">
+            <a href="#" style="width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: var(--primary-light);">IG</a>
+            <a href="#" style="width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: var(--primary-light);">YT</a>
+            <a href="#" style="width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: var(--primary-light);">TK</a>
+            <a href="#" style="width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: var(--primary-light);">FB</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 APEX ATHLETICS Mobile Fitness Center. All Rights Reserved. Designed with passion for fitness.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fixed Mobile Bottom Quick Action Bar (Smartphone Only) -->
+  <nav class="mobile-quick-bar">
+    <a href="tel:+918157876843" class="quick-bar-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      <span>Call</span>
+    </a>
+
+    <a href="https://wa.me/918157876843" target="_blank" class="quick-bar-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+
+    <a href="#contact" class="quick-bar-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 9 0 0 1 18 0z"></path>
+        <circle cx="12" cy="10" r="3"></circle>
+      </svg>
+      <span>Location</span>
+    </a>
+
+    <button class="quick-bar-item highlight-join btn-select-plan" data-plan="Free 3-Day Pass">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+      </svg>
+      <span>Join Now</span>
+    </button>
+  </nav>
+
+  <!-- Join / Free Trial Modal -->
+  <div class="modal-overlay" id="joinModal">
+    <div class="modal-container">
+      <button class="modal-close" aria-label="Close modal">✕</button>
+      <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #ffffff;">Reserve Your Pass</h3>
+      <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1.5rem;">Instant digital membership registration.</p>
+
+      <form id="joinForm">
+        <div class="form-group">
+          <label class="form-label" for="modalPlanSelect">Selected Plan / Pass</label>
+          <input type="text" id="modalPlanSelect" class="form-control" value="Free 3-Day Pass" readonly style="color: var(--primary-light); font-weight: 700;">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="modalName">Full Name</label>
+          <input type="text" id="modalName" class="form-control" placeholder="Alex Morgan" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="modalEmail">Email Address</label>
+          <input type="email" id="modalEmail" class="form-control" placeholder="alex@example.com" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="modalPhone">Phone Number</label>
+          <input type="tel" id="modalPhone" class="form-control" placeholder="+91 81578 76843" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" style="margin-top: 1rem;">Confirm Registration</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Book Trainer Modal -->
+  <div class="modal-overlay" id="trainerModal">
+    <div class="modal-container">
+      <button class="modal-close" aria-label="Close modal">✕</button>
+      <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #ffffff;">Book 1-on-1 Coaching</h3>
+      <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1.5rem;">Reserve a consultation with your master coach.</p>
+
+      <form id="trainerForm">
+        <div class="form-group">
+          <label class="form-label" for="modalTrainerName">Selected Master Coach</label>
+          <input type="text" id="modalTrainerName" class="form-control" value="Marcus Vance" readonly style="color: var(--primary-light); font-weight: 700;">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="tName">Your Full Name</label>
+          <input type="text" id="tName" class="form-control" placeholder="Jordan Lee" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="tPhone">Phone / WhatsApp</label>
+          <input type="tel" id="tPhone" class="form-control" placeholder="+91 81578 76843" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="tGoal">Primary Goal</label>
+          <select id="tGoal" class="form-control">
+            <option value="Fat Loss">Fat Loss & Definition</option>
+            <option value="Muscle Mass">Muscle Hypertrophy</option>
+            <option value="Powerlifting">Powerlifting & Max Strength</option>
+            <option value="Athletics">Athletic Conditioning</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" style="margin-top: 1rem;">Schedule Coaching Session</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Equipment Specification Detail Modal -->
+  <div class="modal-overlay" id="equipmentModal">
+    <div class="modal-container">
+      <button class="modal-close" aria-label="Close modal">✕</button>
+      <div style="border-radius: var(--radius-md); overflow: hidden; height: 220px; margin-bottom: 1.25rem;">
+        <img id="eqModalImg" src="" alt="Equipment" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <span id="eqModalTag" class="badge-discount" style="display: inline-block; margin-bottom: 0.5rem;">Cardio Zone</span>
+      <h3 id="eqModalTitle" style="font-size: 1.4rem; margin-bottom: 0.5rem; color: #ffffff;">Equipment Title</h3>
+      <p id="eqModalDesc" style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.25rem;">Equipment description details...</p>
+      
+      <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 1rem; margin-bottom: 1.25rem;">
+        <div style="font-size: 0.8rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.05em;">Targeted Muscles</div>
+        <div id="eqModalMuscles" style="font-size: 0.95rem; color: var(--primary-light); font-weight: 600; margin-bottom: 0.75rem;">Muscles</div>
+        
+        <div style="font-size: 0.8rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.05em;">Brand & Model</div>
+        <div id="eqModalBrand" style="font-size: 0.95rem; color: #ffffff; font-weight: 600;">Brand</div>
+      </div>
+
+      <button class="btn btn-primary btn-full btn-select-plan" data-plan="Equipment Tour">Request Machine Demo</button>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div class="modal-overlay" id="lightboxModal">
+    <div class="modal-container" style="max-width: 900px; padding: 1rem; background: rgba(9, 12, 11, 0.95);">
+      <button class="modal-close" id="lightboxClose" aria-label="Close preview">✕</button>
+      <div style="position: relative; display: flex; align-items: center; justify-content: center; min-height: 350px;">
+        <button id="lightboxPrev" style="position: absolute; left: 1rem; z-index: 10; font-size: 2rem; color: #fff; background: rgba(0,0,0,0.5); width: 44px; height: 44px; border-radius: 50%; cursor: pointer;">‹</button>
+        <img id="lightboxImg" src="" alt="Gallery Preview" style="max-height: 75vh; width: auto; border-radius: var(--radius-md); object-fit: contain;">
+        <button id="lightboxNext" style="position: absolute; right: 1rem; z-index: 10; font-size: 2rem; color: #fff; background: rgba(0,0,0,0.5); width: 44px; height: 44px; border-radius: 50%; cursor: pointer;">›</button>
+      </div>
+      <div id="lightboxCaption" style="text-align: center; color: var(--text-muted); font-size: 0.95rem; margin-top: 0.75rem; font-weight: 500;"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+:root {
+  /* Color Palette - Matte Black & Emerald Luxury */
+  --bg-dark: #090c0b;
+  --bg-surface: #0f1412;
+  --bg-card: rgba(20, 26, 24, 0.75);
+  --bg-card-hover: rgba(28, 38, 34, 0.85);
+  --bg-glass: rgba(15, 20, 18, 0.65);
+  --bg-glass-heavy: rgba(12, 16, 15, 0.85);
+
+  /* Emerald Accents */
+  --primary: #10b981;
+  --primary-light: #34d399;
+  --primary-dark: #059669;
+  --primary-glow: rgba(16, 185, 129, 0.35);
+  --primary-glow-strong: rgba(16, 185, 129, 0.6);
+  --accent-gold: #fbbf24;
+
+  /* Neutral Shades */
+  --text-main: #f3f4f6;
+  --text-muted: #9ca3af;
+  --text-dim: #6b7280;
+  --border-glass: rgba(16, 185, 129, 0.18);
+  --border-light: rgba(255, 255, 255, 0.08);
+
+  /* Gradients */
+  --grad-primary: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  --grad-primary-hover: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+  --grad-dark-overlay: linear-gradient(180deg, rgba(9, 12, 11, 0.4) 0%, rgba(9, 12, 11, 0.95) 100%);
+  --grad-emerald-mesh: radial-gradient(circle at 50% 20%, rgba(16, 185, 129, 0.15) 0%, transparent 70%);
+  --grad-card-border: linear-gradient(135deg, rgba(16, 185, 129, 0.4), rgba(255, 255, 255, 0.03));
+
+  /* Typography */
+  --font-heading: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Shadows & Glassmorphism */
+  --glass-blur: blur(16px);
+  --glass-blur-sm: blur(8px);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.8);
+  --shadow-emerald: 0 10px 30px rgba(16, 185, 129, 0.25);
+
+  /* Spacing & Radii */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Layout Z-index Layering */
+  --z-base: 1;
+  --z-nav: 100;
+  --z-bottom-bar: 110;
+  --z-drawer: 120;
+  --z-modal: 200;
+  --z-toast: 300;
+}
